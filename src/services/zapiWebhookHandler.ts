@@ -88,8 +88,8 @@ export async function handleZapiWebhookPayload(
 
     try {
       const metaEnv = typeof process !== 'undefined' ? (process.env as any) : ((import.meta as any)?.env || {});
-      const supabaseUrl = metaEnv.VITE_SUPABASE_URL || 'https://kveppbflpyjlyochixjt.supabase.co';
-      const supabaseKey = metaEnv.VITE_SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt2ZXBwYmZscHlqbHlvY2hpeGp0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODg4NjIxMzQsImV4cCI6MjEwNDQzODEzNH0.MRYSGGsiKXmZW2KaO5PEmDxHM-iqQRoAesyrndaJzqg';
+      const supabaseUrl = (metaEnv.VITE_SUPABASE_URL || '').trim();
+      const supabaseKey = (metaEnv.VITE_SUPABASE_ANON_KEY || '').trim();
 
       let queryUrl = `${supabaseUrl}/rest/v1/public_tenant_info?select=*`;
       if (tenantIdOrSlug) {

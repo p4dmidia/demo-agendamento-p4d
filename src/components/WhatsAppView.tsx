@@ -521,8 +521,7 @@ export const WhatsAppView: React.FC<WhatsAppViewProps> = ({
       return;
     }
     if (!isConfigured) {
-      onTriggerToast('Configure suas credenciais da Z-API para disparar mensagens em massa automaticamente.');
-      setIsConfigModalOpen(true);
+      onTriggerToast('Modo demonstração: o disparo automático em massa (Z-API) está desativado neste ambiente. Use os botões de WhatsApp Web para testar os modelos!');
       return;
     }
 
@@ -640,6 +639,10 @@ export const WhatsAppView: React.FC<WhatsAppViewProps> = ({
   const handleSendSingleAppointmentNotification = async (apt: Appointment) => {
     if (!apt.clientPhone) {
       onTriggerToast(`O agendamento de ${apt.clientName} não possui telefone cadastrado.`);
+      return;
+    }
+    if (!isConfigured) {
+      onTriggerToast('Modo demonstração: o envio automático via Z-API está desativado neste ambiente. Use o botão "WhatsApp Web" ao lado para enviar em 1 clique!');
       return;
     }
 
@@ -1562,35 +1565,69 @@ export const WhatsAppView: React.FC<WhatsAppViewProps> = ({
                 <span className="text-[11px] text-slate-400">Isso leva apenas alguns instantes</span>
               </div>
             ) : qrError ? (
-              /* Erro ao gerar */
-              <div className="p-4 rounded-xl bg-rose-50 border border-rose-200 text-rose-900 flex flex-col gap-3">
-                <div className="flex items-start gap-2.5">
-                  <span className="material-symbols-outlined text-rose-600 text-xl shrink-0">error</span>
-                  <div>
-                    <h5 className="font-bold text-xs text-rose-900">Não foi possível carregar o QR Code</h5>
-                    <p className="text-xs text-rose-700 mt-0.5">{qrError}</p>
+              !isConfigured ? (
+                /* Mensagem amigável quando Z-API não está ativada na demonstração */
+                <div className="p-4 rounded-xl bg-sky-50 border border-sky-200 text-sky-950 flex flex-col gap-3">
+                  <div className="flex items-start gap-2.5">
+                    <span className="material-symbols-outlined text-sky-600 text-xl shrink-0">info</span>
+                    <div>
+                      <h5 className="font-bold text-xs text-sky-950">Automação via Z-API opcional (Modo Demonstração)</h5>
+                      <p className="text-xs text-sky-800 mt-1 leading-relaxed">
+                        {qrError}
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-center justify-end gap-2 pt-2 border-t border-sky-200/60">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        handleCloseQrModal();
+                        setIsConfigModalOpen(true);
+                      }}
+                      className="px-3 py-1.5 rounded-lg text-xs font-semibold text-sky-800 hover:bg-sky-100 transition-colors cursor-pointer"
+                    >
+                      Configurar Z-API
+                    </button>
+                    <button
+                      type="button"
+                      onClick={handleCloseQrModal}
+                      className="px-4 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold shadow-sm transition-all cursor-pointer"
+                    >
+                      Entendi
+                    </button>
                   </div>
                 </div>
-                <div className="flex items-center justify-end gap-2 pt-2 border-t border-rose-200/60">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      handleCloseQrModal();
-                      setIsConfigModalOpen(true);
-                    }}
-                    className="px-3 py-1.5 rounded-lg text-xs font-semibold text-rose-800 hover:bg-rose-100 transition-colors cursor-pointer"
-                  >
-                    Ver Credenciais Z-API
-                  </button>
-                  <button
-                    type="button"
-                    onClick={handleOpenQrModal}
-                    className="px-4 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-sm transition-all cursor-pointer"
-                  >
-                    Tentar Novamente
-                  </button>
+              ) : (
+                /* Erro ao gerar quando credenciais existem */
+                <div className="p-4 rounded-xl bg-rose-50 border border-rose-200 text-rose-900 flex flex-col gap-3">
+                  <div className="flex items-start gap-2.5">
+                    <span className="material-symbols-outlined text-rose-600 text-xl shrink-0">error</span>
+                    <div>
+                      <h5 className="font-bold text-xs text-rose-900">Não foi possível carregar o QR Code</h5>
+                      <p className="text-xs text-rose-700 mt-0.5">{qrError}</p>
+                    </div>
+                  </div>
+                  <div className="flex items-center justify-end gap-2 pt-2 border-t border-rose-200/60">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        handleCloseQrModal();
+                        setIsConfigModalOpen(true);
+                      }}
+                      className="px-3 py-1.5 rounded-lg text-xs font-semibold text-rose-800 hover:bg-rose-100 transition-colors cursor-pointer"
+                    >
+                      Ver Credenciais Z-API
+                    </button>
+                    <button
+                      type="button"
+                      onClick={handleOpenQrModal}
+                      className="px-4 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-sm transition-all cursor-pointer"
+                    >
+                      Tentar Novamente
+                    </button>
+                  </div>
                 </div>
-              </div>
+              )
             ) : qrCodeImage ? (
               /* Exibição do QR Code ativo */
               <div className="flex flex-col md:flex-row items-center gap-6 py-2">

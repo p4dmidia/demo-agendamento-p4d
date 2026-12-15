@@ -107,6 +107,13 @@ export async function sendZapiTextMessage(params: {
   const token = params.config?.token?.trim() || fallback.token;
   const clientToken = params.config?.clientToken?.trim() || fallback.clientToken;
 
+  if (!instanceId || !token) {
+    return {
+      success: false,
+      error: 'Modo demonstração: o envio automático via WhatsApp (Z-API) não está ativado neste ambiente.',
+    };
+  }
+
   let cleanPhone = params.phone.replace(/\D/g, '');
   if (!cleanPhone) {
     return { success: false, error: 'Telefone do destinatário não informado.' };
@@ -218,7 +225,7 @@ export async function getZapiQrCode(config?: Partial<ZapiConfig>): Promise<{
   if (!instanceId || !token) {
     return {
       connected: false,
-      error: 'ID da Instância e Token não configurados.',
+      error: 'Neste ambiente de demonstração, a conexão automática do WhatsApp (Z-API) está desativada. Você pode testar as mensagens gratuitamente pelo botão "WhatsApp Web".',
     };
   }
 

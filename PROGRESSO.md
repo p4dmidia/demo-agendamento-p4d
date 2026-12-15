@@ -17,14 +17,14 @@
 - [x] Removidas todas as menções residuais a `"Bella Vita"` e `"Mariane"` das telas visíveis.
 - [x] Aplicada a cor principal da Vitta Estética (`#0EA5A4`, lida dinamicamente do banco em `settings.primary_color`) nas telas da empresa e no agendamento público sem alterar a lógica do sistema.
 
-## Etapa 3 — Teste no Navegador (`localhost`) (Em andamento)
-- [ ] Rodar `npm install` e `npm run dev`.
-- [ ] Entrar com `demo@p4dmidia.com.br` e conferir: agenda da semana cheia (15 agendamentos), 3 profissionais, 8 serviços e 15 clientes.
-- [ ] Abrir página pública `/agendar/vitta-estetica` em modo celular e concluir um agendamento do começo ao fim (validando gravação no banco).
-- [ ] Conferir se nenhuma tela exibe `"Bella Vita"`, `"Mariane"` ou `"Serviços Agenda"`.
-- [ ] Garantir que as telas de WhatsApp (Z-API) e Agente IA exibam mensagem amigável (sem erros quebrados) na falta das integrações.
+## Etapa 3 — Teste no Navegador (`localhost`) (Concluída e aprovada)
+- [x] Rodado `npm install` e `npm run dev` (servidor local ativo e validado sem erros de console ou rede).
+- [x] Login com `demo@p4dmidia.com.br` validado: agenda da semana cheia (15 agendamentos iniciais distribuídos de segunda a sábado), 3 profissionais (`Juliana Rocha`, `Patrícia Lima`, `Renata Souza`), 8 serviços e 15 clientes.
+- [x] Página pública `/agendar/vitta-estetica` aberta em modo celular (`390x844`) e agendamento completo realizado do começo ao fim (voucher `#VI-5674`, confirmado no banco em `public.appointments` para 16/12 às 15:00 com `Patrícia Lima`).
+- [x] Conferido em todas as telas visitadas (`/landing`, `/login`, painel interno completo e `/agendar/vitta-estetica`) que nenhuma exibe `"Bella Vita"`, `"Mariane"` ou `"Serviços Agenda"`.
+- [x] Ajustadas mensagens amigáveis de demonstração em `src/services/zapiService.ts` e `src/components/WhatsAppView.tsx` para evitar chamadas vazias à Z-API e esconder caixas vermelhas de erro quando WhatsApp/IA não estão configurados.
 
-## Etapa 4 — Publicação na Cloudflare Pages
+## Etapa 4 — Publicação na Cloudflare Pages (Em andamento)
 - [ ] Garantir redirecionamento SPA (`_redirects`) para não dar erro 404 ao recarregar rotas internas (F5).
 - [ ] Publicar na Cloudflare Pages (conta `agenciap4d@gmail.com`) com build `npm run build`, saída `dist` e variáveis `VITE_` do `.env` novo.
 - [ ] Conectar e validar o domínio `demo-agenda.p4dmidia.com.br` com HTTPS.

@@ -83,7 +83,7 @@ export const ContractModal: React.FC<ContractModalProps> = ({
                 Contrato de Licenciamento e Prestação de Serviços
               </h3>
               <p className="text-[11px] text-slate-400">
-                Plataforma Serviços Agenda &bull; Termos Jurídicos Oficiais
+                Plataforma Agenda Online &bull; Termos Jurídicos Oficiais
               </p>
             </div>
           </div>
@@ -134,7 +134,7 @@ export const ContractModal: React.FC<ContractModalProps> = ({
               CONTRATO DE LICENCIAMENTO DE USO DE PLATAFORMA DIGITAL E PRESTAÇÃO DE SERVIÇOS TECNOLÓGICOS
             </h1>
             <h2 className="text-sm sm:text-base font-bold text-purple-700 mt-1 uppercase">
-              PLATAFORMA SERVIÇOS AGENDA
+              PLATAFORMA AGENDA ONLINE
             </h2>
           </div>
 
@@ -148,10 +148,10 @@ export const ContractModal: React.FC<ContractModalProps> = ({
               <p className="font-bold text-slate-900 text-xs sm:text-sm">
                 CONTRATADA – FORNECEDORA DA PLATAFORMA
               </p>
-              <p><strong>Razão Social:</strong> SERVIÇOS AGENDA TECNOLOGIA E SERVICOS DIGITAIS LTDA</p>
-              <p><strong>Nome Fantasia:</strong> SERVIÇOS AGENDA</p>
+              <p><strong>Razão Social:</strong> AGENDA ONLINE TECNOLOGIA E SERVICOS DIGITAIS LTDA</p>
+              <p><strong>Nome Fantasia:</strong> AGENDA ONLINE</p>
               <p><strong>CNPJ:</strong> Registrado e ativo nos termos da legislação federal</p>
-              <p><strong>Plataforma Web:</strong> servicosagenda.com.br</p>
+              <p><strong>Plataforma Web:</strong> demo-agenda.p4dmidia.com.br</p>
               <p className="text-xs text-slate-500 italic">Doravante denominada simplesmente CONTRATADA.</p>
             </div>
 
@@ -198,7 +198,7 @@ export const ContractModal: React.FC<ContractModalProps> = ({
               CLÁUSULA 1ª – DO OBJETO
             </h3>
             <p className="text-justify">
-              <strong>1.1.</strong> O presente contrato tem por objeto o licenciamento temporário, não exclusivo e intransferível de uso da plataforma digital denominada <strong>SERVIÇOS AGENDA</strong>, disponibilizada pela CONTRATADA à CONTRATANTE.
+              <strong>1.1.</strong> O presente contrato tem por objeto o licenciamento temporário, não exclusivo e intransferível de uso da plataforma digital denominada <strong>AGENDA ONLINE</strong>, disponibilizada pela CONTRATADA à CONTRATANTE.
             </p>
             <p className="text-justify">
               <strong>1.2.</strong> A plataforma tem como finalidade oferecer ferramentas tecnológicas para facilitar a organização, administração, comunicação, divulgação e relacionamento comercial entre a CONTRATANTE e seus respectivos clientes.
@@ -215,7 +215,7 @@ export const ContractModal: React.FC<ContractModalProps> = ({
               CLÁUSULA 2ª – DAS FUNCIONALIDADES DA PLATAFORMA
             </h3>
             <p className="text-justify">
-              <strong>2.1.</strong> A plataforma <strong>SERVIÇOS AGENDA</strong> poderá disponibilizar, conforme o plano contratado:
+              <strong>2.1.</strong> A plataforma <strong>AGENDA ONLINE</strong> poderá disponibilizar, conforme o plano contratado:
             </p>
             <ul className="list-disc pl-6 space-y-1 text-slate-700">
               <li>Sistema de agendamento online de serviços;</li>
@@ -251,7 +251,7 @@ export const ContractModal: React.FC<ContractModalProps> = ({
               <strong>3.1.</strong> A CONTRATADA atua exclusivamente como fornecedora de tecnologia, disponibilizando um ambiente digital que permite à CONTRATANTE organizar e administrar seus serviços e facilitar o contato com seus clientes.
             </p>
             <p className="text-justify">
-              <strong>3.2.</strong> A <strong>SERVIÇOS AGENDA</strong> não executa, supervisiona, fiscaliza ou garante os serviços oferecidos pela CONTRATANTE aos consumidores finais.
+              <strong>3.2.</strong> A <strong>AGENDA ONLINE</strong> não executa, supervisiona, fiscaliza ou garante os serviços oferecidos pela CONTRATANTE aos consumidores finais.
             </p>
             <p className="text-justify">
               <strong>3.3.</strong> A plataforma constitui ferramenta tecnológica de conexão e gestão, não participando da negociação, contratação ou execução dos serviços realizados entre a CONTRATANTE e seus clientes, salvo quando houver serviço adicional expressamente contratado com a CONTRATADA.
@@ -265,7 +265,7 @@ export const ContractModal: React.FC<ContractModalProps> = ({
               CLÁUSULA 4ª – DA RESPONSABILIDADE EXCLUSIVA PELOS SERVIÇOS PRESTADOS AOS CLIENTES
             </h3>
             <p className="text-justify">
-              <strong>4.1.</strong> A CONTRATANTE reconhece expressamente que a SERVIÇOS AGENDA é exclusivamente uma plataforma tecnológica, não sendo a empresa responsável pela prestação dos serviços que a CONTRATANTE oferece ou comercializa aos seus clientes.
+              <strong>4.1.</strong> A CONTRATANTE reconhece expressamente que a AGENDA ONLINE é exclusivamente uma plataforma tecnológica, não sendo a empresa responsável pela prestação dos serviços que a CONTRATANTE oferece ou comercializa aos seus clientes.
             </p>
             <p className="text-justify">
               <strong>4.2.</strong> Toda negociação, contratação, execução, cobrança, entrega, qualidade, segurança e garantia dos serviços oferecidos pela CONTRATANTE serão de responsabilidade da própria CONTRATANTE, nos limites da legislação aplicável.
@@ -291,7 +291,7 @@ export const ContractModal: React.FC<ContractModalProps> = ({
               <strong>4.5.</strong> A CONTRATADA não será responsável por descumprimentos contratuais, falhas, atrasos, acidentes, prejuízos ou conflitos decorrentes exclusivamente da atuação da CONTRATANTE ou de seus profissionais, quando não houver participação ou falha imputável à plataforma.
             </p>
             <p className="text-justify">
-              <strong>4.6.</strong> A utilização da plataforma não significa que a SERVIÇOS AGENDA recomenda, certifica, garante ou assume responsabilidade pela qualidade dos serviços anunciados pela CONTRATANTE.
+              <strong>4.6.</strong> A utilização da plataforma não significa que a AGENDA ONLINE recomenda, certifica, garante ou assume responsabilidade pela qualidade dos serviços anunciados pela CONTRATANTE.
             </p>
             <p className="text-justify">
               <strong>4.7.</strong> Eventuais reclamações relativas aos serviços contratados pelos consumidores deverão ser encaminhadas à CONTRATANTE, responsável por sua análise e resolução.
@@ -308,7 +308,7 @@ export const ContractModal: React.FC<ContractModalProps> = ({
               CLÁUSULA 5ª – DAS OBRIGAÇÕES DA CONTRATADA
             </h3>
             <p className="text-justify">
-              <strong>5.1.</strong> Compete à SERVIÇOS AGENDA:
+              <strong>5.1.</strong> Compete à AGENDA ONLINE:
             </p>
             <ul className="list-[lower-alpha] pl-6 space-y-1 text-slate-700">
               <li>Disponibilizar o acesso à plataforma conforme o plano contratado;</li>
@@ -374,7 +374,7 @@ export const ContractModal: React.FC<ContractModalProps> = ({
               CLÁUSULA 8ª – DO SISTEMA FINANCEIRO E DOS PAGAMENTOS DOS CLIENTES
             </h3>
             <p className="text-justify">
-              <strong>8.1.</strong> O módulo financeiro disponibilizado pela SERVIÇOS AGENDA constitui ferramenta de organização, registro, controle e acompanhamento das movimentações financeiras da CONTRATANTE.
+              <strong>8.1.</strong> O módulo financeiro disponibilizado pela AGENDA ONLINE constitui ferramenta de organização, registro, controle e acompanhamento das movimentações financeiras da CONTRATANTE.
             </p>
             <p className="text-justify">
               <strong>8.2.</strong> A CONTRATANTE será responsável pela exatidão dos lançamentos, informações fiscais, cobranças e obrigações tributárias relacionadas às suas atividades.
@@ -426,7 +426,7 @@ export const ContractModal: React.FC<ContractModalProps> = ({
               <strong>10.2.</strong> A CONTRATANTE declara possuir os direitos ou autorizações necessários para utilizar as marcas, imagens e materiais disponibilizados.
             </p>
             <p className="text-justify">
-              <strong>10.3.</strong> A personalização não transfere à CONTRATANTE a propriedade intelectual do software, código-fonte, infraestrutura ou tecnologia da SERVIÇOS AGENDA.
+              <strong>10.3.</strong> A personalização não transfere à CONTRATANTE a propriedade intelectual do software, código-fonte, infraestrutura ou tecnologia da AGENDA ONLINE.
             </p>
           </section>
 
@@ -486,7 +486,7 @@ export const ContractModal: React.FC<ContractModalProps> = ({
               CLÁUSULA 13ª – DA PROPRIEDADE INTELECTUAL
             </h3>
             <p className="text-justify">
-              <strong>13.1.</strong> A plataforma <strong>SERVIÇOS AGENDA</strong>, incluindo sua estrutura, software, códigos, funcionalidades, design e tecnologia, permanece de propriedade de seus respectivos titulares.
+              <strong>13.1.</strong> A plataforma <strong>AGENDA ONLINE</strong>, incluindo sua estrutura, software, códigos, funcionalidades, design e tecnologia, permanece de propriedade de seus respectivos titulares.
             </p>
             <p className="text-justify">
               <strong>13.2.</strong> A CONTRATANTE recebe apenas o direito de utilização durante a vigência contratual.
@@ -532,13 +532,13 @@ export const ContractModal: React.FC<ContractModalProps> = ({
               <strong>15.1.</strong> A CONTRATANTE reconhece que seus clientes são consumidores de seus próprios produtos e serviços, não se tornando, apenas pelo uso do sistema de agendamento, clientes dos serviços profissionais da CONTRATADA.
             </p>
             <p className="text-justify">
-              <strong>15.2.</strong> A <strong>SERVIÇOS AGENDA</strong> não contrata profissionais, não estabelece preços, não realiza procedimentos e não assume obrigações de execução dos serviços oferecidos pela CONTRATANTE.
+              <strong>15.2.</strong> A <strong>AGENDA ONLINE</strong> não contrata profissionais, não estabelece preços, não realiza procedimentos e não assume obrigações de execução dos serviços oferecidos pela CONTRATANTE.
             </p>
             <p className="text-justify">
               <strong>15.3.</strong> A CONTRATANTE deverá identificar-se claramente perante seus clientes como responsável pela prestação dos serviços, inclusive nas informações de seu estabelecimento disponibilizadas na plataforma.
             </p>
             <p className="text-justify">
-              <strong>15.4.</strong> A CONTRATANTE compromete-se a não divulgar informações que induzam o consumidor a acreditar que a SERVIÇOS AGENDA é a prestadora dos serviços anunciados.
+              <strong>15.4.</strong> A CONTRATANTE compromete-se a não divulgar informações que induzam o consumidor a acreditar que a AGENDA ONLINE é a prestadora dos serviços anunciados.
             </p>
             <p className="text-justify">
               <strong>15.5.</strong> Caso a CONTRATADA seja envolvida em reclamação ou demanda decorrente exclusivamente de ato ou omissão da CONTRATANTE, esta deverá colaborar com esclarecimentos, documentos e providências necessárias, respondendo pelos prejuízos que comprovadamente lhe sejam imputáveis, observada a legislação aplicável e os direitos de terceiros.
@@ -611,7 +611,7 @@ export const ContractModal: React.FC<ContractModalProps> = ({
                 </div>
                 <div className="border-t border-slate-300 pt-2">
                   <p className="font-bold text-slate-900 text-xs">CONTRATADA</p>
-                  <p className="text-[11px] text-slate-600">SERVIÇOS AGENDA TECNOLOGIA LTDA</p>
+                  <p className="text-[11px] text-slate-600">AGENDA ONLINE TECNOLOGIA LTDA</p>
                 </div>
               </div>
 

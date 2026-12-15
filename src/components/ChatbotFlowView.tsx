@@ -32,7 +32,7 @@ interface SimulatorMessage {
 // MODELO GENÉRICO DE ATENDIMENTO PRÉ-DEFINIDO (DEFAULT FLOW)
 // ==============================================================================
 const createDefaultFlow = (tenantName: string, slug: string): ChatbotFlowConfig => {
-  const hostOrigin = typeof window !== 'undefined' ? window.location.origin : 'https://servicosagenda.com.br';
+  const hostOrigin = typeof window !== 'undefined' ? window.location.origin : 'https://demo-agenda.p4dmidia.com.br';
   const bookingLink = `${hostOrigin}/agendar/${slug || 'empresa'}`;
 
   return {
@@ -747,7 +747,7 @@ export const ChatbotFlowView: React.FC<ChatbotFlowViewProps> = ({
 
   // Helper to replace variables in bot message
   const parseBotVariables = (text: string): string => {
-    const hostOrigin = typeof window !== 'undefined' ? window.location.origin : 'https://servicosagenda.com.br';
+    const hostOrigin = typeof window !== 'undefined' ? window.location.origin : 'https://demo-agenda.p4dmidia.com.br';
     const bookingLink = `${hostOrigin}/agendar/${activeTenant?.slug || 'empresa'}`;
     const open = activeTenant?.settings?.businessHours?.open || '08:00';
     const close = activeTenant?.settings?.businessHours?.close || '19:00';

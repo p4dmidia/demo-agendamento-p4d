@@ -142,18 +142,18 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
       {showWordmark && (
         <div className="flex flex-col leading-none">
           <span
-            className={`${wordmarkSize.servicos} font-medium tracking-tight ${
-              isDarkBg ? 'text-purple-200/90' : 'text-slate-500'
-            }`}
-          >
-            serviços
-          </span>
-          <span
-            className={`${wordmarkSize.agenda} font-bold tracking-tight -mt-0.5 ${
+            className={`${wordmarkSize.agenda} font-bold tracking-tight ${
               isDarkBg ? 'text-white' : 'text-[#4C1D95]'
             }`}
           >
             Agenda
+          </span>
+          <span
+            className={`${wordmarkSize.servicos} font-semibold tracking-wide -mt-0.5 ${
+              isDarkBg ? 'text-purple-200/90' : 'text-slate-500'
+            }`}
+          >
+            Online
           </span>
 
           {showTagline && (

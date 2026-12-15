@@ -247,7 +247,8 @@ export const ConfiguracoesView: React.FC<ConfiguracoesViewProps> = ({ onTriggerT
 
   // Quick preset colors
   const colorPresets = [
-    { name: 'Roxo Bella Vita', hex: '#7c3aed' },
+    { name: 'Turquesa Vitta', hex: '#0EA5A4' },
+    { name: 'Roxo Clássico', hex: '#7c3aed' },
     { name: 'Âmbar Dom Camilo', hex: '#b45309' },
     { name: 'Esmeralda', hex: '#059669' },
     { name: 'Azul Real', hex: '#2563eb' },

@@ -132,7 +132,7 @@ export const AfiliadosView: React.FC<AfiliadosViewProps> = ({
     if (!formName.trim() || !formEmail.trim() || !activeTenant?.id) return;
 
     const code = (formCode || formName.split(' ')[0] + 'SAAS').toUpperCase().replace(/[^A-Z0-9]/g, '');
-    const origin = typeof window !== 'undefined' ? window.location.origin : 'https://servicosagenda.com.br';
+    const origin = typeof window !== 'undefined' ? window.location.origin : 'https://demo-agenda.p4dmidia.com.br';
 
     try {
       const created = await createAffiliateInSupabase(activeTenant.id, {
@@ -187,7 +187,7 @@ export const AfiliadosView: React.FC<AfiliadosViewProps> = ({
             </span>
           </div>
           <p className="text-xs sm:text-sm text-[#4a4455] mt-1">
-            Gestão de influenciadores, consultores e agências parceiras que comercializam o <b>Serviços Agenda</b> para clínicas e barbearias.
+            Gestão de influenciadores, consultores e agências parceiras que comercializam o <b>Agenda Online</b> para clínicas e barbearias.
           </p>
         </div>
 
@@ -485,7 +485,7 @@ export const AfiliadosView: React.FC<AfiliadosViewProps> = ({
           <div className="md:col-span-2 bg-white rounded-2xl border border-[#eaedff] p-6 shadow-sm space-y-4">
             <h3 className="text-base font-bold text-[#131b2e]">Regras Globais do Programa de Afiliados</h3>
             <p className="text-xs text-[#7b7487]">
-              Definição dos termos contratuais e comissões para comercialização do SaaS <b>Serviços Agenda</b> por Mariane Ramos D’ Ambrosio.
+              Definição dos termos contratuais e comissões para comercialização do SaaS <b>Agenda Online</b>.
             </p>
 
             <div className="space-y-4 pt-2">

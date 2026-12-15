@@ -1,5 +1,5 @@
 /**
- * Serviços Agenda - Gerador de Código Pix (Padrão Banco Central / EMV BRCode)
+ * Agenda Online - Gerador de Código Pix (Padrão Banco Central / EMV BRCode)
  * e Integração com Mercado Pago para Pagamento de Sinal de Agendamento.
  */
 
@@ -135,7 +135,7 @@ export async function createMercadoPagoPixCharge(params: {
       description: params.description,
       payment_method_id: 'pix',
       payer: {
-        email: params.payerEmail || 'cliente@servicosagenda.com',
+        email: params.payerEmail || 'cliente@agendaonline.com.br',
         first_name: params.payerName.split(' ')[0] || 'Cliente',
         last_name: params.payerName.split(' ').slice(1).join(' ') || 'Agenda',
         phone: {

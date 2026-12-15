@@ -34,6 +34,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
 }) => {
   const { activeTenant } = useTenant();
   const { user } = useAuth();
+  const brandColor = activeTenant?.settings?.primaryColor || '#0EA5A4';
 
   const [selectedTimeRange, setSelectedTimeRange] = useState<'Hoje' | 'Esta semana' | 'Este mês'>('Hoje');
   const [revenueRange, setRevenueRange] = useState<'7 dias' | '30 dias' | '90 dias'>('7 dias');
@@ -535,7 +536,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                     cy="50"
                     fill="transparent"
                     r="38"
-                    stroke="#7c3aed"
+                    stroke={brandColor}
                     strokeDasharray="238.76"
                     strokeDashoffset={238.76 - (238.76 * (donutConfirmadosPct / 100))}
                     strokeLinecap="round"
@@ -682,8 +683,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             <svg className="w-full h-full overflow-visible" preserveAspectRatio="none" viewBox="0 0 700 200">
               <defs>
                 <linearGradient id="purpleGrad" x1="0%" x2="0%" y1="0%" y2="100%">
-                  <stop offset="0%" stopColor="#7c3aed" stopOpacity="0.35" />
-                  <stop offset="100%" stopColor="#7c3aed" stopOpacity="0.0" />
+                  <stop offset="0%" stopColor={brandColor} stopOpacity="0.35" />
+                  <stop offset="100%" stopColor={brandColor} stopOpacity="0.0" />
                 </linearGradient>
               </defs>
 
@@ -705,7 +706,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                     d={`M ${chartDays[0].x},${chartDays[0].y} ` +
                        chartDays.slice(1).map((p) => `L ${p.x},${p.y}`).join(' ')}
                     fill="none"
-                    stroke="#7c3aed"
+                    stroke={brandColor}
                     strokeLinecap="round"
                     strokeWidth="3.5"
                   />
@@ -719,8 +720,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                   cx={pt.x}
                   cy={pt.y}
                   r={activeChartPoint === idx ? 6 : 4}
-                  fill={activeChartPoint === idx ? '#7c3aed' : '#ffffff'}
-                  stroke="#7c3aed"
+                  fill={activeChartPoint === idx ? brandColor : '#ffffff'}
+                  stroke={brandColor}
                   strokeWidth={activeChartPoint === idx ? 3 : 2.5}
                   className="cursor-pointer transition-all"
                   onMouseEnter={() => setActiveChartPoint(idx)}

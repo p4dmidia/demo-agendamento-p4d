@@ -15,7 +15,7 @@ export const QuickCampaignModal: React.FC<QuickCampaignModalProps> = ({
   const [discount, setDiscount] = useState('15%');
   const [channel, setChannel] = useState<'whatsapp' | 'sms'>('whatsapp');
   const [message, setMessage] = useState(
-    'Olá {nome}! Notamos que faz algum tempo desde seu último cuidado facial na Clínica Bella Vita. Preparamos uma condição especial de 15% OFF para você renovar seu protocolo esta semana. Responda SIM para agendar!'
+    'Olá {nome}! Notamos que faz algum tempo desde seu último cuidado facial na Vitta Estética. Preparamos uma condição especial de 15% OFF para você renovar seu protocolo esta semana. Responda SIM para agendar!'
   );
   const [isSending, setIsSending] = useState(false);
 

@@ -270,7 +270,7 @@ export const LandingPageView: React.FC = () => {
               <span className="text-[#4C1D95]">E como você controla tudo por trás.</span>
             </h2>
             <p className="text-sm sm:text-base text-slate-600 font-normal">
-              Do agendamento online à confirmação pelo WhatsApp, acompanhe como o Serviços Agenda conecta cliente, equipe e gestão em uma única experiência.
+              Do agendamento online à confirmação pelo WhatsApp, acompanhe como o Agenda Online conecta cliente, equipe e gestão em uma única experiência.
             </p>
           </div>
 
@@ -286,7 +286,7 @@ export const LandingPageView: React.FC = () => {
                     : 'text-[#4C1D95] hover:text-[#7C3AED]'
                 }`}
               >
-                <span>🌸 Clínica Bella Vita — Estética</span>
+                <span>✨ Vitta Estética — Estética</span>
               </button>
               <button
                 type="button"
@@ -310,19 +310,19 @@ export const LandingPageView: React.FC = () => {
               <div className="flex items-center gap-3.5">
                 <div
                   className="w-12 h-12 rounded-2xl text-white font-bold flex items-center justify-center text-base shadow-sm"
-                  style={{ backgroundColor: previewTheme === 'clinica' ? '#7C3AED' : '#B45309' }}
+                  style={{ backgroundColor: previewTheme === 'clinica' ? '#0EA5A4' : '#B45309' }}
                 >
-                  {previewTheme === 'clinica' ? 'BV' : 'DC'}
+                  {previewTheme === 'clinica' ? 'VE' : 'DC'}
                 </div>
                 <div>
                   <h3 className="font-bold text-base text-slate-900">
-                    {previewTheme === 'clinica' ? 'Clínica Bella Vita' : 'Barbearia Dom Camilo'}
+                    {previewTheme === 'clinica' ? 'Vitta Estética' : 'Barbearia Dom Camilo'}
                   </h3>
                   <p className="text-xs text-slate-500 font-medium">
                     {previewTheme === 'clinica' ? 'Estética Avançada' : 'Barbearia & Cuidados Masculinos'}
                   </p>
-                  <p className="text-xs font-mono font-bold mt-0.5" style={{ color: previewTheme === 'clinica' ? '#7C3AED' : '#B45309' }}>
-                    seusistema.com/agendar/{previewTheme === 'clinica' ? 'bella-vita' : 'dom-camilo'}
+                  <p className="text-xs font-mono font-bold mt-0.5" style={{ color: previewTheme === 'clinica' ? '#0EA5A4' : '#B45309' }}>
+                    seusistema.com/agendar/{previewTheme === 'clinica' ? 'vitta-estetica' : 'dom-camilo'}
                   </p>
                 </div>
               </div>
@@ -385,7 +385,7 @@ export const LandingPageView: React.FC = () => {
 
                 <div className="p-4 bg-white rounded-xl border border-emerald-200 text-xs text-slate-700 space-y-2 shadow-2xs">
                   <p className="italic text-slate-600">
-                    &ldquo;Olá, Mariana! Seu horário na {previewTheme === 'clinica' ? 'Clínica Bella Vita' : 'Barbearia Dom Camilo'} está marcado para hoje às 15h. Responda 1 para confirmar sua presença.&rdquo;
+                    &ldquo;Olá, Mariana! Seu horário na {previewTheme === 'clinica' ? 'Vitta Estética' : 'Barbearia Dom Camilo'} está marcado para hoje às 15h. Responda 1 para confirmar sua presença.&rdquo;
                   </p>
                   <div className="flex items-center gap-1.5 text-[11px] text-emerald-700 font-bold pt-1 border-t border-slate-100">
                     <span className="material-symbols-outlined text-[0.875rem]">done_all</span>
@@ -456,13 +456,13 @@ export const LandingPageView: React.FC = () => {
               </ul>
             </div>
 
-            {/* Com o Serviços Agenda */}
+            {/* Com o Agenda Online */}
             <div className="p-7 rounded-3xl bg-[#EDE9FE]/60 border-2 border-[#A78BFA] space-y-5 shadow-xs">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-xl bg-[#4C1D95] text-white flex items-center justify-center font-bold text-base">
                   ✓
                 </div>
-                <h3 className="text-lg font-bold text-[#4C1D95]">Com o Serviços Agenda</h3>
+                <h3 className="text-lg font-bold text-[#4C1D95]">Com o Agenda Online</h3>
               </div>
               <ul className="space-y-3.5 text-xs sm:text-sm text-slate-700">
                 <li className="flex items-start gap-2.5">
@@ -509,7 +509,7 @@ export const LandingPageView: React.FC = () => {
             </h2>
             <p className="text-sm sm:text-base text-purple-100/90 leading-relaxed">
               Agenda em um lugar. WhatsApp em outro. Financeiro em planilha. Clientes espalhados em contatos.<br />
-              O Serviços Agenda foi criado para colocar <strong className="text-white font-semibold">sua operação em um único sistema.</strong>
+              O Agenda Online foi criado para colocar <strong className="text-white font-semibold">sua operação em um único sistema.</strong>
             </p>
           </div>
 
@@ -801,13 +801,13 @@ export const LandingPageView: React.FC = () => {
         </div>
       </section>
 
-      {/* 8. POR QUE SERVIÇOS AGENDA? (BLOCO ROXO DE VALOR) */}
+      {/* 8. POR QUE AGENDA ONLINE? (BLOCO ROXO DE VALOR) */}
       <section className="py-20 lg:py-24 bg-gradient-to-br from-[#1E1035] via-[#2E1065] to-[#4C1D95] text-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           
           <div className="text-center max-w-3xl mx-auto space-y-3">
             <span className="px-3.5 py-1 rounded-full bg-white/10 text-[#A78BFA] text-xs font-bold uppercase tracking-wider">
-              POR QUE SERVIÇOS AGENDA?
+              POR QUE AGENDA ONLINE?
             </span>
             <h2 className="text-3xl sm:text-5xl font-bold text-white leading-tight">
               Feito para facilitar a rotina<br />
@@ -874,7 +874,7 @@ export const LandingPageView: React.FC = () => {
               Escolha o plano ideal para o momento do seu negócio.
             </h2>
             <p className="text-sm sm:text-base text-slate-600">
-              Experimente o Serviços Agenda por <strong className="text-[#4C1D95]">7 dias grátis</strong> e conheça a plataforma antes de contratar.
+              Experimente o Agenda Online por <strong className="text-[#4C1D95]">7 dias grátis</strong> e conheça a plataforma antes de contratar.
             </p>
 
             {/* Toggle Mensal / Anual */}
@@ -1050,7 +1050,7 @@ export const LandingPageView: React.FC = () => {
           </p>
 
           <p className="text-xs sm:text-sm text-purple-200">
-            Crie sua conta, configure seu estabelecimento e conheça o Serviços Agenda gratuitamente.
+            Crie sua conta, configure seu estabelecimento e conheça o Agenda Online gratuitamente.
           </p>
 
           <div className="pt-3">

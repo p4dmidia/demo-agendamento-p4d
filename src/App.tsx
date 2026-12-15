@@ -480,8 +480,22 @@ function MainLayout({ screen = 'visao-geral', onNavigate }: MainLayoutProps) {
     setServices((prev) => prev.filter((s) => s.id !== id));
   };
 
+  const tenantPrimaryColor = activeTenant?.settings?.primaryColor || '#0EA5A4';
+
+  useEffect(() => {
+    document.documentElement.style.setProperty('--tenant-primary', tenantPrimaryColor);
+    document.body.setAttribute('data-tenant-theme', 'active');
+    return () => {
+      document.body.removeAttribute('data-tenant-theme');
+    };
+  }, [tenantPrimaryColor]);
+
   return (
-    <div className="flex min-h-screen bg-[#f8f9fa] text-[#131b2e] font-sans antialiased overflow-x-hidden">
+    <div
+      data-tenant-theme="active"
+      style={{ '--tenant-primary': tenantPrimaryColor } as React.CSSProperties}
+      className="flex min-h-screen bg-[#f8f9fa] text-[#131b2e] font-sans antialiased overflow-x-hidden"
+    >
       {/* Sidebar Navigation */}
       <Sidebar
         currentScreen={currentScreen}
@@ -963,10 +977,23 @@ function PublicBookingWrapper() {
     };
   }, [slug]);
 
+  const publicPrimaryColor = resolvedTenant?.settings?.primaryColor || '#0EA5A4';
+
+  useEffect(() => {
+    document.documentElement.style.setProperty('--tenant-primary', publicPrimaryColor);
+    document.body.setAttribute('data-tenant-theme', 'active');
+    return () => {
+      document.body.removeAttribute('data-tenant-theme');
+    };
+  }, [publicPrimaryColor]);
+
   if (isLoading) {
     return (
       <div className="min-h-screen bg-[#f8fafc] flex flex-col items-center justify-center p-4">
-        <div className="w-12 h-12 rounded-2xl bg-[#7c3aed] flex items-center justify-center text-white text-lg font-bold shadow-lg mb-3 animate-pulse">
+        <div
+          className="w-12 h-12 rounded-2xl flex items-center justify-center text-white text-lg font-bold shadow-lg mb-3 animate-pulse"
+          style={{ backgroundColor: publicPrimaryColor }}
+        >
           <span className="material-symbols-outlined animate-spin text-2xl">sync</span>
         </div>
         <p className="text-sm font-semibold text-[#131b2e]">Carregando agendamento online...</p>
@@ -995,7 +1022,11 @@ function PublicBookingWrapper() {
   }
 
   return (
-    <div className="min-h-screen bg-[#f8fafc] py-6 px-3">
+    <div
+      data-tenant-theme="active"
+      style={{ '--tenant-primary': publicPrimaryColor } as React.CSSProperties}
+      className="min-h-screen bg-[#f8fafc] py-6 px-3"
+    >
       <PublicBookingView
         tenant={resolvedTenant}
         services={services}

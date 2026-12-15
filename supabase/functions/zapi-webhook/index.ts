@@ -344,7 +344,7 @@ Deno.serve(async (req: Request) => {
     if (req.method === 'GET') {
       return jsonResponse({
         status: 'online',
-        service: 'Serviços Agenda - Z-API WhatsApp Chatbot Webhook (Supabase Edge Function)',
+        service: 'Agenda Online - Z-API WhatsApp Chatbot Webhook (Supabase Edge Function)',
         tenant: tenant.slug,
         authenticated: true,
         timestamp: new Date().toISOString(),
@@ -424,7 +424,7 @@ Deno.serve(async (req: Request) => {
     const hostOrigin =
       Deno.env.get('PUBLIC_APP_URL') ||
       (typeof settings.publicAppUrl === 'string' && settings.publicAppUrl.trim()) ||
-      'https://servicosagenda.com.br';
+      'https://demo-agenda.p4dmidia.com.br';
 
     const hours = settings.businessHours
       ? `${settings.businessHours.open || '08:00'} às ${settings.businessHours.close || '19:00'}`

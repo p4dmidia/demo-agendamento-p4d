@@ -183,7 +183,7 @@ export const UserProfileModal: React.FC<UserProfileModalProps> = ({
                 {fullName || 'Meu Perfil'}
               </h2>
               <p className="text-xs text-purple-100 truncate mt-0.5">
-                {user?.email || 'usuario@servicosagenda.com'}
+                {user?.email || 'usuario@agendaonline.com.br'}
               </p>
               <div className="flex flex-wrap items-center gap-1.5 mt-2">
                 <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[0.6875rem] font-bold bg-white/20 text-white backdrop-blur-sm">

@@ -480,7 +480,7 @@ export const PagamentosView: React.FC<PagamentosViewProps> = ({
     }
 
     const txCode = `PIX-${Math.floor(100000 + Math.random() * 900000)}`;
-    const merchantName = depositPixMerchantName.trim() || activeTenant?.name || 'ServicosAgenda';
+    const merchantName = depositPixMerchantName.trim() || activeTenant?.name || 'AgendaOnline';
     const merchantCity = depositPixMerchantCity.trim() || 'SAO PAULO';
 
     const pixPayload = generatePixCopiaECola({
@@ -601,7 +601,7 @@ export const PagamentosView: React.FC<PagamentosViewProps> = ({
   });
 
   // Current company webhook url
-  const hostOrigin = typeof window !== 'undefined' ? window.location.origin : 'https://servicosagenda.com.br';
+  const hostOrigin = typeof window !== 'undefined' ? window.location.origin : 'https://demo-agenda.p4dmidia.com.br';
   const companyWebhookUrl = `${hostOrigin}/api/webhooks/payments/${activeTenant?.id || ''}`;
 
   // Helper status badge label and color

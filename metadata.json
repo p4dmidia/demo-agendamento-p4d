@@ -1,6 +1,6 @@
 {
-  "name": "Serviços Agenda",
-  "description": "Plataforma de gestão e agendamento para clínicas e estética - Clínica Bella Vita",
+  "name": "Agenda Online",
+  "description": "Plataforma de gestão e agendamento para clínicas e estética - Vitta Estética",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

@@ -173,7 +173,7 @@ export const SuperAdminView: React.FC<SuperAdminViewProps> = ({
         </div>
       </div>
 
-      {/* KPI Cards SaaS (Visão Global da Mariane) */}
+      {/* KPI Cards SaaS (Visão Global) */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
         <div className="p-5 rounded-xl bg-white border border-[#eaedff] shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
           <div className="flex items-start justify-between">

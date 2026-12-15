@@ -12,12 +12,12 @@
 - [x] Usuário `demo@p4dmidia.com.br` criado no Authentication (já confirmado) e vinculado como `owner` da Vitta Estética em `public.tenant_members`.
 - [x] Arquivo `.env` criado na raiz apenas com `VITE_SUPABASE_URL` e `VITE_SUPABASE_ANON_KEY` (ignorado pelo Git, sem `service_role`/secret key).
 
-## Etapa 2 — Marca da Plataforma e Identidade Visual (Em andamento)
-- [ ] Trocar o nome `"Serviços Agenda"` por `"Agenda Online"` em todo o sistema (telas, título da página, modais, e-mails e textos).
-- [ ] Remover menções residuais a `"Bella Vita"` e `"Mariane"` das telas visíveis.
-- [ ] Garantir que a cor principal da Vitta Estética (`#0EA5A4`) apareça nas telas da empresa sem alterar a lógica do sistema.
+## Etapa 2 — Marca da Plataforma e Identidade Visual (Concluída e aprovada)
+- [x] Trocado o nome `"Serviços Agenda"` por `"Agenda Online"` em todo o sistema (título da página, metadados, logotipo, splash de carregamento, landing page, contrato, modais, textos, PIX e webhooks).
+- [x] Removidas todas as menções residuais a `"Bella Vita"` e `"Mariane"` das telas visíveis.
+- [x] Aplicada a cor principal da Vitta Estética (`#0EA5A4`, lida dinamicamente do banco em `settings.primary_color`) nas telas da empresa e no agendamento público sem alterar a lógica do sistema.
 
-## Etapa 3 — Teste no Navegador (`localhost`)
+## Etapa 3 — Teste no Navegador (`localhost`) (Em andamento)
 - [ ] Rodar `npm install` e `npm run dev`.
 - [ ] Entrar com `demo@p4dmidia.com.br` e conferir: agenda da semana cheia (15 agendamentos), 3 profissionais, 8 serviços e 15 clientes.
 - [ ] Abrir página pública `/agendar/vitta-estetica` em modo celular e concluir um agendamento do começo ao fim (validando gravação no banco).

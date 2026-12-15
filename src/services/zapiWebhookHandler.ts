@@ -30,7 +30,7 @@ export interface ZapiIncomingPayload {
 export async function handleZapiWebhookPayload(
   payload: ZapiIncomingPayload,
   tenantIdOrSlug?: string,
-  hostOrigin: string = 'https://servicosagenda.com.br'
+  hostOrigin: string = 'https://demo-agenda.p4dmidia.com.br'
 ): Promise<{
   success: boolean;
   action: 'replied' | 'ignored' | 'error';

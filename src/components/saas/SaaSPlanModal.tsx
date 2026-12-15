@@ -115,8 +115,8 @@ export const SaaSPlanModal: React.FC<SaaSPlanModalProps> = ({ isOpen, onClose, o
 
   // Gerador de Pix da Plataforma para assinatura do SaaS
   const pixCopiaECola = generatePixCopiaECola({
-    pixKey: 'financeiro@servicosagenda.com',
-    merchantName: 'SERVICOS AGENDA SAAS',
+    pixKey: 'financeiro@agendaonline.com.br',
+    merchantName: 'AGENDA ONLINE SAAS',
     merchantCity: 'SAO PAULO',
     amount: currentPrice,
     txId: `SUB${activeTenant.id.slice(0, 8).toUpperCase()}`,
@@ -170,7 +170,7 @@ export const SaaSPlanModal: React.FC<SaaSPlanModalProps> = ({ isOpen, onClose, o
               Escolha o Plano Ideal para a sua Empresa
             </h2>
             <p className="text-xs sm:text-sm text-slate-500 mt-1">
-              Desbloqueie todo o potencial do Serviços Agenda para <strong>{activeTenant.name}</strong>.
+              Desbloqueie todo o potencial do Agenda Online para <strong>{activeTenant.name}</strong>.
             </p>
           </div>
           <button

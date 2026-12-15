@@ -44,7 +44,7 @@ const SCREEN_TITLES: Record<ScreenType, string> = {
   'relatorios': 'Relatórios Gerenciais',
   'configuracoes': 'Configurações do Sistema',
   'ajuda-e-suporte': 'Central de Ajuda e Suporte',
-  'super-admin': 'Super Admin (Mariane)',
+  'super-admin': 'Super Admin',
   'agendamento-online': 'Agendamento Online Público'
 };
 
@@ -175,7 +175,7 @@ export const Header: React.FC<HeaderProps> = ({
             <button
               onClick={() => returnToSuperAdmin(onNavigate)}
               className="ml-2 inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-100 hover:bg-amber-200 text-amber-900 text-xs font-bold transition-colors"
-              title="Encerrar visualização e voltar ao painel da Mariane"
+              title="Encerrar visualização e voltar ao painel Super Admin"
             >
               <span className="material-symbols-outlined text-[0.875rem]">arrow_back</span>
               Voltar ao Super Admin
@@ -375,7 +375,7 @@ export const Header: React.FC<HeaderProps> = ({
                   {user?.user_metadata?.full_name || (user?.email ? user.email.split('@')[0] : 'Usuário')}
                 </p>
                 <p className="text-[0.6875rem] text-[#7b7487] truncate mt-0.5">
-                  {user?.email || 'usuario@servicosagenda.com'}
+                  {user?.email || 'usuario@agendaonline.com.br'}
                 </p>
                 <span className={`inline-block mt-1.5 px-2 py-0.5 rounded-full font-medium text-[0.625rem] ${
                   isSuperAdmin ? 'bg-purple-100 text-[#630ed4]' : 'bg-slate-100 text-slate-700'

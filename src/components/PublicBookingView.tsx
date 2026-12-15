@@ -409,10 +409,10 @@ export const PublicBookingView: React.FC<PublicBookingViewProps> = ({
     }
   }, [effectiveTenant]);
 
-  const hostOrigin = typeof window !== 'undefined' ? window.location.origin : 'https://servicosagenda.com.br';
+  const hostOrigin = typeof window !== 'undefined' ? window.location.origin : 'https://demo-agenda.p4dmidia.com.br';
   const publicUrl = `${hostOrigin}/agendar/${effectiveTenant?.slug || 'empresa'}`;
   const portalUrl = `/portal/${effectiveTenant?.slug || 'empresa'}`;
-  const primaryColor = effectiveTenant?.settings?.primaryColor || '#7c3aed';
+  const primaryColor = effectiveTenant?.settings?.primaryColor || '#0EA5A4';
 
   // Dynamic categories
   const categories = ['todos', ...Array.from(new Set(displayServices.map((s) => s.category).filter(Boolean)))];

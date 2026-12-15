@@ -44,7 +44,7 @@ export function resetSession(phone: string) {
 export const createDefaultFlow = (
   tenantName: string,
   slug: string,
-  hostOrigin: string = 'https://servicosagenda.com.br'
+  hostOrigin: string = 'https://demo-agenda.p4dmidia.com.br'
 ): ChatbotFlowConfig => {
   const bookingLink = `${hostOrigin}/agendar/${slug || 'empresa'}`;
 
@@ -166,7 +166,7 @@ export function formatNodeForWhatsApp(
     hostOrigin?: string;
   }
 ): string {
-  const host = tenantInfo.hostOrigin || 'https://servicosagenda.com.br';
+  const host = tenantInfo.hostOrigin || 'https://demo-agenda.p4dmidia.com.br';
   const bookingLink = `${host}/agendar/${tenantInfo.slug || 'empresa'}`;
   const address = tenantInfo.address || 'Consulte nosso endereço';
   const hours = tenantInfo.businessHours || 'Segunda a Sábado das 08h às 19h';

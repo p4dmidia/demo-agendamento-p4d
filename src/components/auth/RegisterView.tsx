@@ -163,7 +163,7 @@ export const RegisterView: React.FC<RegisterViewProps> = ({ onBackToLogin }) => 
               required
               value={businessName}
               onChange={(e) => setBusinessName(e.target.value)}
-              placeholder="Ex: Clínica Bella Vita / Barbearia Dom Camilo"
+              placeholder="Ex: Vitta Estética / Barbearia Dom Camilo"
               className="w-full h-11 pl-10 pr-3.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-[#7C3AED] focus:ring-2 focus:ring-[#7C3AED]/20 text-xs font-medium text-slate-900 transition-all outline-none"
             />
           </div>
@@ -323,7 +323,7 @@ export const RegisterView: React.FC<RegisterViewProps> = ({ onBackToLogin }) => 
                 }}
                 className="text-[#7C3AED] font-bold underline hover:text-[#4C1D95] cursor-pointer inline-flex items-center gap-0.5"
               >
-                Contrato de Licenciamento da Plataforma Serviços Agenda
+                Contrato de Licenciamento da Plataforma Agenda Online
                 <span className="material-symbols-outlined text-[10px]">open_in_new</span>
               </button>
               .

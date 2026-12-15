@@ -14,7 +14,7 @@ export const AuthLoadingSplash: React.FC = () => {
         {/* Brand and loading text */}
         <div className="text-center">
           <h1 className="text-xl font-bold text-white tracking-tight">
-            Serviços Agenda
+            Agenda Online
           </h1>
           <p className="text-xs text-slate-400 mt-0.5">
             Carregando sistema...

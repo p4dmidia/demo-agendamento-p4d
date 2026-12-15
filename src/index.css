@@ -151,3 +151,99 @@
 ::-webkit-scrollbar {
   display: none;
 }
+
+/* Dynamic company primary color theme (driven from activeTenant.settings.primaryColor, e.g. #0EA5A4) */
+:root {
+  --tenant-primary: #0EA5A4;
+}
+
+[data-tenant-theme="active"] .bg-\[\#7c3aed\],
+[data-tenant-theme="active"] .bg-\[\#6e3aca\],
+[data-tenant-theme="active"] .bg-\[\#630ed4\],
+[data-tenant-theme="active"] .bg-purple-600,
+[data-tenant-theme="active"] .bg-purple-700 {
+  background-color: var(--tenant-primary) !important;
+}
+
+[data-tenant-theme="active"] .hover\:bg-\[\#630ed4\]:hover,
+[data-tenant-theme="active"] .hover\:bg-\[\#6b2fd8\]:hover,
+[data-tenant-theme="active"] .hover\:bg-purple-700:hover,
+[data-tenant-theme="active"] .hover\:bg-purple-800:hover {
+  background-color: color-mix(in srgb, var(--tenant-primary) 84%, black) !important;
+}
+
+[data-tenant-theme="active"] .bg-\[\#eaddff\],
+[data-tenant-theme="active"] .bg-\[\#ebddff\],
+[data-tenant-theme="active"] .bg-\[\#e7deff\],
+[data-tenant-theme="active"] .bg-\[\#f8f5ff\],
+[data-tenant-theme="active"] .bg-purple-50,
+[data-tenant-theme="active"] .bg-purple-50\/50,
+[data-tenant-theme="active"] .bg-purple-50\/70,
+[data-tenant-theme="active"] .bg-purple-100 {
+  background-color: color-mix(in srgb, var(--tenant-primary) 13%, white) !important;
+}
+
+[data-tenant-theme="active"] .hover\:bg-purple-50:hover,
+[data-tenant-theme="active"] .hover\:bg-purple-100:hover {
+  background-color: color-mix(in srgb, var(--tenant-primary) 20%, white) !important;
+}
+
+[data-tenant-theme="active"] .bg-\[\#630ed4\]\/10 {
+  background-color: color-mix(in srgb, var(--tenant-primary) 12%, transparent) !important;
+}
+
+[data-tenant-theme="active"] .hover\:bg-\[\#630ed4\]\/20:hover {
+  background-color: color-mix(in srgb, var(--tenant-primary) 22%, transparent) !important;
+}
+
+[data-tenant-theme="active"] .text-\[\#7c3aed\],
+[data-tenant-theme="active"] .text-\[\#630ed4\],
+[data-tenant-theme="active"] .text-\[\#6e3aca\],
+[data-tenant-theme="active"] .text-\[\#581db3\],
+[data-tenant-theme="active"] .text-\[\#524584\],
+[data-tenant-theme="active"] .text-purple-600,
+[data-tenant-theme="active"] .text-purple-700,
+[data-tenant-theme="active"] .text-purple-800,
+[data-tenant-theme="active"] .text-purple-900,
+[data-tenant-theme="active"] .text-purple-950,
+[data-tenant-theme="active"] .hover\:text-\[\#630ed4\]:hover,
+[data-tenant-theme="active"] .group:hover .group-hover\:text-\[\#630ed4\] {
+  color: color-mix(in srgb, var(--tenant-primary) 86%, black) !important;
+}
+
+[data-tenant-theme="active"] .text-white.bg-\[\#7c3aed\],
+[data-tenant-theme="active"] .text-white.bg-\[\#6e3aca\],
+[data-tenant-theme="active"] .text-white.bg-purple-600,
+[data-tenant-theme="active"] .text-white.bg-purple-700 {
+  color: #ffffff !important;
+}
+
+[data-tenant-theme="active"] .border-\[\#7c3aed\],
+[data-tenant-theme="active"] .border-purple-600,
+[data-tenant-theme="active"] .focus\:border-\[\#7c3aed\]:focus,
+[data-tenant-theme="active"] .hover\:border-\[\#7c3aed\]:hover {
+  border-color: var(--tenant-primary) !important;
+}
+
+[data-tenant-theme="active"] .border-purple-100,
+[data-tenant-theme="active"] .border-purple-200,
+[data-tenant-theme="active"] .border-purple-200\/80,
+[data-tenant-theme="active"] .border-purple-300,
+[data-tenant-theme="active"] .hover\:border-\[\#7c3aed\]\/40:hover {
+  border-color: color-mix(in srgb, var(--tenant-primary) 35%, white) !important;
+}
+
+[data-tenant-theme="active"] .ring-\[\#7c3aed\],
+[data-tenant-theme="active"] .focus\:ring-\[\#7c3aed\]:focus,
+[data-tenant-theme="active"] .group:hover .group-hover\:ring-\[\#7c3aed\] {
+  --tw-ring-color: var(--tenant-primary) !important;
+}
+
+[data-tenant-theme="active"] .peer:checked ~ .peer-checked\:bg-\[\#7c3aed\],
+[data-tenant-theme="active"] .peer:checked ~ .peer-checked\:bg-purple-600 {
+  background-color: var(--tenant-primary) !important;
+}
+
+[data-tenant-theme="active"] .accent-\[\#7c3aed\] {
+  accent-color: var(--tenant-primary) !important;
+}
